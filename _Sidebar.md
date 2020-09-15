@@ -22,26 +22,26 @@
   * [Scripts in Enterprise Architect][scripts-in-Enterprise-Architect]
 
  
-[home]: Home.md
-[resources]: Harmonized-Model-resources.md
-[model-access]: Harmonized-model-access.md
-[structure-of-model]: Structure-of-the-Harmonized-Model.md
-[prefixes]: Prefixes.md
-[package-tags]: Package-tags-in-the-Harmonized-Model.md
-[about-version-control]: Version-control-and-Enterprise-Architect.md
-[project-review]: Model-project-review-using-Enterprise-Architect.md
-[model-dev-workflow]: Model-development-workflow.md
-[initiate-dev]: Initiate-model-development.md
-[configure-model-project]: Configure-model-project.md
-[edit-model-project]: Edit-model-project.md
-[merge-model-changes]: Merge-model-changes.md
-[model-quality-and-tools]: Model-quality-and-tools.md
-[model-documentation-and-publication]: Documentation-and-publication-of-models.md
-[documentation-of-uml-models]: Documentation-of-uml-models.md
-[model-diagram-export]: Model-diagram-export.md
-[model-version-and-status]: Model-versions-and-status.md
-[model-searches-in-Enterprise-Architect]: Model-searches-in-Enterprise-Architect.md
-[scripts-in-Enterprise-Architect]: Scripts-in-Enterprise-Architect.md
-[creating-xml-schemas-with-shapechange]: Creating-XML-Schemas-from-the-Harmonized-Model-using-ShapeChange.md
+[home]: Home
+[resources]: Harmonized-Model-resources
+[model-access]: Harmonized-model-access
+[structure-of-model]: Structure-of-the-Harmonized-Model
+[prefixes]: Prefixes
+[package-tags]: Package-tags-in-the-Harmonized-Model
+[about-version-control]: Version-control-and-Enterprise-Architect
+[project-review]: Model-project-review-using-Enterprise-Architect
+[model-dev-workflow]: Model-development-workflow
+[initiate-dev]: Initiate-model-development
+[configure-model-project]: Configure-model-project
+[edit-model-project]: Edit-model-project
+[merge-model-changes]: Merge-model-changes
+[model-quality-and-tools]: Model-quality-and-tools
+[model-documentation-and-publication]: Documentation-and-publication-of-models
+[documentation-of-uml-models]: Documentation-of-uml-models
+[model-diagram-export]: Model-diagram-export
+[model-version-and-status]: Model-versions-and-status
+[model-searches-in-Enterprise-Architect]: Model-searches-in-Enterprise-Architect
+[scripts-in-Enterprise-Architect]: Scripts-in-Enterprise-Architect
+[creating-xml-schemas-with-shapechange]: Creating-XML-Schemas-from-the-Harmonized-Model-using-ShapeChange
 
 
