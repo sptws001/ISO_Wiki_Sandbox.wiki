@@ -3,7 +3,7 @@ Merging model packages into the Official version of the Harmonized Model is comp
 
 This process outlines the typical steps required to complete the merge process, highlighting the roles of the Editorial and Official versions of the Harmonized Model.
 
-![Figure - Merge changes into the Official HM](https://github.com/ISO-TC211/HMMG/blob/master/WikiIllustrations/HM-Merge-Changes-In-Official-HM.png)
+![Figure - Merge changes into the Official HM](https://github.com/sptws001/ISO_Wiki_Sandbox/tree/master/WikiIllustrations/HM-Merge-Changes-In-Official-HM.png)
 
 #### 4.1 Compare local XMI to Editorial master XMI and create change log
 The first step of the merge process is to compare the submitted model package XMI file to the XMI file for the model package from the Editorial version of the Harmonized Model. Any major changes not accounted for in the change log should be clarified prior to merging them into the Editorial version of the Harmonized Model. 
