@@ -21,7 +21,6 @@
   * [Model searches in Enterprise Architect][model-searches-in-Enterprise-Architect]  
   * [Scripts in Enterprise Architect][scripts-in-Enterprise-Architect]
 
- 
 [home]: Home.md
 [resources]: Harmonized-Model-resources.md
 [model-access]: Harmonized-model-access.md
