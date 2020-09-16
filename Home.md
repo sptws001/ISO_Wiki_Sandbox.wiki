@@ -8,29 +8,8 @@ The wiki content can be accessed directly via the table of contents, and is gene
 * model structure and conventions (e.g. tags, etc.)
 * model development and maintenance workflow
 * model quality and tools
+* model publication and exchange
 
 **Important** This wiki is not intended to duplicate the wealth of technical information available on the Sparx Systems or GitHub web sites, and focuses specifically on core concepts related to effectively work with and maintain the Harmonized Model using the core tools.
 
-### [ISO/TC211 Wiki on best practices for modelling geographic information in UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki) 
-This wiki describes best practices for modelling geographic information in UML.
-
-### [Harmonized Model resources and access instructions](https://github.com/ISO-TC211/HMMG/wiki/Harmonized-Model-resources.md)
-The ISO/TC 211 Harmonized UML Model is maintained with Sparx Enterprise Architect in Sparx ProCloud Services. 
-
-The model can be accessed in several ways:
-
-* via a web browser 
-* via Reusable Assets in Enterprise Architect
-* direct access to Sparx ProCloud in Enterprise Architect
-* local access via downloaded Enterprise Architect project
-
-### [Structure of the Harmonized Model](https://github.com/ISO-TC211/HMMG/wiki/Structure-of-the-Harmonized-Model)
-This page provides a description of the package structure of the Harmonized Model.
-
-### [Model development and maintenance workflow]()
-
-
-### [Version control and Enterprise Architect]()
-
-
-### [Model quality management and tools]()
+Please visit the [ISO/TC211 Wiki on best practices for modelling geographic information in UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki) for guidance and best practices for modelling geographic information in UML.
