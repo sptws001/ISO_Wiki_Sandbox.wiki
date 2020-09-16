@@ -11,7 +11,7 @@ An Enterprise Architect project with a complete copy of the Harmonized Model is 
 
 ### Reusable Assets
 Parts of the model can be imported and reused in other models as Reusable Assets. GUIDs for model elements are maintained from the old Subversion based repository, which means any existing links from local models to elements from the Harmonized Model remain unchanged. 
-To connect to the asset service: See the user guide for [Reusable Assets](https://sparxsystems.com/enterprise_architect_user_guide/15.0/model_repository/connect_to_asset_service.html). 
+To connect to the asset service: See the user guide for [Reusable Assets](https://sparxsystems.com/enterprise_architect_user_guide/15.2/model_repository/connect_to_asset_service.html). 
 
 Apply the following parameters for the connection:
 * `Name: iso_in_the_cloud`

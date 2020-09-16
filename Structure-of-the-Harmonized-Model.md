@@ -17,13 +17,3 @@ Each standard part/edition package are and shall always be named with a specific
 > ISO [standard number]-[part number] Edition [Edition number] - e.g. "ISO 19110 Edition 2" or "ISO 19115-1 Edition 1"
 
 ![Standards package structure](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/SubStructure.png)
-
-### [Prefixes used in the model](https://github.com/ISO-TC211/HMMG/wiki/Prefixes)
-Prefixes are used frequently throughout the Harmonized Model and refer to specific standards. This page lists the current prefixes in use and the standards to which they refer.
-
-## Tagged values
-Each package has additional tagged values to help identify the individual standard, part and edition:
-[Package tagged values](https://github.com/ISO-TC211/HMMG/wiki/Package-tags-in-the-Harmonized-Model)
-
-## Modelling
-ISO/TC211 models shall be modelled according to [ISO/TC211 Best Practices for modelling geographic information in UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki).
