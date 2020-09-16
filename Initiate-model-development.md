@@ -1,7 +1,7 @@
 ### 1.0 Initiate model development or maintenance
 When model development is initiated, setup steps may be required to prepare the Harmonized Model to accept the work undertaken by the editing team. This process outlines the critical steps required for each type of model development.
 
-![Figure - Initiate model development](https://github.com/sptws001/ISO_Wiki_Sandbox/tree/master/WikiIllustrations/HM-Initiate-Model-Development.png)
+![Figure - Initiate model development](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/HM-Initiate-Model-Development.png)
  
 #### 1.1 Type of model development activity?
 When planning new development, the type of development activity and process will impact the setup required.
