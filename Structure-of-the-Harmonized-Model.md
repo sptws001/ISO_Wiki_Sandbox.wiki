@@ -5,7 +5,7 @@ See also the [ISO/TC211 Wiki on best practices for modelling geographic informat
 ## Main package structure
 The Harmonized Model is organized with three main packages: "ISO TC211", "OGC" and "Other ISO Standards". 
 
-![Main package structure](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/MainPackages.png)
+![Main package structure](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations)
 
 ## Standards packages structure
 Each standard has a main subpackage under the main package "ISO TC211". Within each of these subpackages, there is one package for each part and edition of the standard.
