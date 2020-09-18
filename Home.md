@@ -1,6 +1,6 @@
 ## Welcome to the ISO/TC211 HMMG Wiki
 
-The purpose of this wiki is to assist with understanding, accessing, and using the ISO/TC211 Harmonized UML Model. Information is also provided for use by project teams and members of the Harmonized Model Maintenance Group (HMMG) responsible for model undertaking development and maintenance, and merging new and updated models into the official repositories.
+The purpose of this wiki is to assist with understanding, accessing, and using the ISO/TC211 Harmonized UML Model. Information is also provided for use by project teams and members of the Harmonized Model Maintenance Group (HMMG) responsible for undertaking model development and maintenance, and merging new and updated models into the official repositories.
 
 The wiki content can be accessed directly via the table of contents, and is generally organized according to the following themes:
 

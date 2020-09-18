@@ -1,16 +1,32 @@
-### Harmonized Model Access
+### Harmonized Model access
 
+The Harmonized Model can be access through a number of methods. This page is organized the present typical user access mehtods, followed by those employed by project teams developing and maintaining standards, including the Harmonized Model Maintenance Group (HMMG).
 
-### WebEA Access
-The model is available on [http://iso.sparxcloud.com](http://iso.sparxcloud.com/index.php).
-Registered users can log in and edit the model, while all users can view the model in read-only mode. 
-The WebEA Model shows the current model in the cloud repository and will always be up to date. 
+### WebEA access
 
-### Downloading the Enterprise Architect (EA) Project
-An Enterprise Architect project with a complete copy of the Harmonized Model is available for download from [the HMMG GitHub](https://github.com/ISO-TC211/HMMG/tree/master/EA). The copy is updated periodically.
+The Harmonized Model is available for access via web browser (computer, tablet, phone) via [http://iso.sparxcloud.com](http://iso.sparxcloud.com/index.php).
+The WebEA Model shows the current model in the cloud repository and will always be up to date.
+Registered users can log in and edit the model (*ISO - Full* option), while all users can view the model in read-only (*ISO - read-only* option) mode. 
+
+### Downloading the Enterprise Architect (EA) project
+
+An Enterprise Architect project with a complete copy of the Harmonized Model is available for convenience for users running the full or read-only version of Enterprise Architect.
+
+The **Official** version of the Harmonized Model can be downloaded from [the EA folder on the HMMG GitHub](https://github.com/ISO-TC211/HMMG/tree/master/EA).
+
+The **Editorial** version of the Harmonized Model can also be downloaded from [the Editorial folder on the HMMG GitHub](https://github.com/ISO-TC211/HMMG/tree/master/EditorialVersion).
+
+**Important**
+> These projects are updated **periodically**.
+
+### Downloading the XMI packages for individual standards
+
+The Enterprise Architect project available on the HMMG GitHub site is a convenient resource for accessing the full Harmonized Model in a single download. This project is populated by XMI files also used with ProCloud and Reusable Asset Service. XMI files for individual standards can be downloaded from the GitHub site [the HMMG GitHub](https://github.com/ISO-TC211/HMMG/tree/master/XMI/2.1).
 
 ### Reusable Assets
-Parts of the model can be imported and reused in other models as Reusable Assets. GUIDs for model elements are maintained from the old Subversion based repository, which means any existing links from local models to elements from the Harmonized Model remain unchanged. 
+
+Parts of the model can be imported and reused in other models as Reusable Assets. GUIDs for model elements are maintained from the old Subversion based repository, which means any existing links from local models to elements from the Harmonized Model remain unchanged.
+
 To connect to the asset service: See the user guide for [Reusable Assets](https://sparxsystems.com/enterprise_architect_user_guide/15.2/model_repository/connect_to_asset_service.html). 
 
 Apply the following parameters for the connection:
@@ -23,7 +39,8 @@ Apply the following parameters for the connection:
 Select one storage and import to your model. One storage is created for each main standard number, containing all parts and editions.  
 Important note for standards in development: Additional packages with only the standard in development may exist in addition. These will be periodically updated with new versions.
 
-### Direct Access in Enterprise Architect (for editors only)
+### Direct access in Enterprise Architect (for editors only)
+
 For direct access in Enterprise Architect: Select to open a cloud connection, and apply the following parameters:
 
 * `Name: iso_in_the_cloud`
