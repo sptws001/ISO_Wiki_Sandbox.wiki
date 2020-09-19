@@ -24,7 +24,7 @@
  
 [home]: Home
 [resources]: Harmonized-Model-resources
-[model-access]: Harmonized-model-access
+[model-access]: Harmonized-Model-access
 [structure-of-model]: Structure-of-the-Harmonized-Model
 [prefixes]: Prefixes
 [package-tags]: Package-tags-in-the-Harmonized-Model

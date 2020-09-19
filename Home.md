@@ -10,6 +10,6 @@ The wiki content can be accessed directly via the table of contents, and is gene
 * model quality and tools
 * model publication and exchange
 
-**Important** This wiki is not intended to duplicate the wealth of technical information available on the Sparx Systems or GitHub web sites, and focuses specifically on core concepts related to effectively work with and maintain the Harmonized Model using the core tools.
+**Important** This wiki is not intended to duplicate the wealth of technical information available on the Sparx Systems or GitHub web sites, and focuses specifically on core concepts related to effectively work with and maintain the Harmonized Model using these and other useful tools.
 
 Please visit the [ISO/TC211 Wiki on best practices for modelling geographic information in UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki) for guidance and best practices for modelling geographic information in UML.

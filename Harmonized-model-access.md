@@ -1,6 +1,6 @@
 ### Harmonized Model access
 
-The Harmonized Model can be access through a number of methods. This page is organized the present typical user access mehtods, followed by those employed by project teams developing and maintaining standards, including the Harmonized Model Maintenance Group (HMMG).
+The Harmonized Model can be accessed through a number of methods. This page is organized the present typical user access methods, followed by those employed by project teams developing and maintaining standards, including the Harmonized Model Maintenance Group (HMMG).
 
 ### WebEA access
 
@@ -21,13 +21,13 @@ The **Editorial** version of the Harmonized Model can also be downloaded from [t
 
 ### Downloading the XMI packages for individual standards
 
-The Enterprise Architect project available on the HMMG GitHub site is a convenient resource for accessing the full Harmonized Model in a single download. This project is populated by XMI files also used with ProCloud and Reusable Asset Service. XMI files for individual standards can be downloaded from the GitHub site [the HMMG GitHub](https://github.com/ISO-TC211/HMMG/tree/master/XMI/2.1).
+The Enterprise Architect project available on the HMMG GitHub site is a convenient resource for accessing the full Harmonized Model in a single download. This project is populated by XMI files also used with ProCloud and Reusable Asset Service. XMI files for individual standards can be downloaded from [the XMI folder on the HMMG GitHub](https://github.com/ISO-TC211/HMMG/tree/master/XMI/2.1).
 
 ### Reusable Assets
 
 Parts of the model can be imported and reused in other models as Reusable Assets. GUIDs for model elements are maintained from the old Subversion based repository, which means any existing links from local models to elements from the Harmonized Model remain unchanged.
 
-To connect to the asset service: See the user guide for [Reusable Assets](https://sparxsystems.com/enterprise_architect_user_guide/15.2/model_repository/connect_to_asset_service.html). 
+To connect to the asset service please refer to the Enterprise Architect user guide for [Reusable Assets](https://sparxsystems.com/enterprise_architect_user_guide/15.2/model_repository/connect_to_asset_service.html). 
 
 Apply the following parameters for the connection:
 * `Name: iso_in_the_cloud`
@@ -36,8 +36,10 @@ Apply the following parameters for the connection:
 * `Port: 804`
 * `Model Name: iso`
 
-Select one storage and import to your model. One storage is created for each main standard number, containing all parts and editions.  
-Important note for standards in development: Additional packages with only the standard in development may exist in addition. These will be periodically updated with new versions.
+Select one storage (equivalent to a model package in Enterprise Architect) and import to your model. One storage is created for each main standard number, containing all parts and editions.  
+
+**Important**
+> For standards in development, additional packages with only the standard in development may exist prior to final merge into the Official version of the Harmonized Model. These will be periodically updated with new versions through the development cycle.
 
 ### Direct access in Enterprise Architect (for editors only)
 

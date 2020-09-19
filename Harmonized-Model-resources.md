@@ -1,6 +1,6 @@
 ### The Harmonized Model
 
-The Harmonized Model is the compilation of packages which represent the conceptual and implementation models for the vaious parts of the standards for which models have been developed. Model packages are managed on a per-project basis. In other words, a project team developing or revising a standard cannot introduce changes into other standards. A project team can propose changes to be added to a backlog for consideration, but timeframes for implementation would depend on the nature of the request. Some changes can be implemented outside a formal development/revision cycle, others cannot.
+The Harmonized Model is the compilation of packages which represent the conceptual and implementation models for the vaious parts of the standards for which models have been developed. Model packages are managed on a per-project basis. In other words, a project team developing or revising a standard cannot introduce changes into other standards. A project team can propose changes to be added to a backlog for consideration, but timeframes for implementation would depend on the nature of the request and those changes would be submitted separate from the project the team is working on.
 
 The Harmonized Model Maintenance Group (HMMG) is responsible for publication of any new or updated models into the approved respositories, and the team works with indiviudal project teams to set up the structures required for them to work on models for indiviudal standards without impacting the official resources.
 
