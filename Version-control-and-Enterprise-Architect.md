@@ -1,4 +1,4 @@
-### Version control
+## Version control
 
 Version control encompasses the practices necessary to manage various versions of a resource throughout its lifecycle. Although version control is typically attributed to software development, these practices go beyond software and are commonly applied to documents, data, and so on.
 

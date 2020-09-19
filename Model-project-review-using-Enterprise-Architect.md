@@ -1,4 +1,4 @@
-### Model project review using Enterprise Architect
+## Model project review using Enterprise Architect
 The comparison of model projects is a critical step in the version control process and overall model quality management to ensuring errors do not manifest themselves in official standards. The [ISO TC211 UML best practices](https://github.com/ISO-TC211/UML-Best-Practices) wiki provides information on specific quality control checks recommended for all model projects.
 
 Two tools instrumental to model quality management are Enterprise Architect and Git.

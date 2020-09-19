@@ -1,4 +1,4 @@
-### Harmonized Model access
+## Harmonized Model access
 
 The Harmonized Model can be accessed through a number of methods. This page is organized the present typical user access methods, followed by those employed by project teams developing and maintaining standards, including the Harmonized Model Maintenance Group (HMMG).
 

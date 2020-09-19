@@ -1,11 +1,13 @@
+## Model package structure
+
 This page describes the structure of the Harmonized Model. The described structure shall also be used for new standard projects. 
 
-## Main package structure
+### Main package structure
 The Harmonized Model is organized with three main packages: "ISO TC211", "OGC" and "Other ISO Standards". 
 
 ![Main package structure](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/MainPackages.png)
 
-## Standards packages structure
+### Standards packages structure
 Each standard has a main subpackage under the main package "ISO TC211". Within each of these subpackages, there is one package for each part and edition of the standard.
 
 The standards main packages are and shall always be named with a specific structure: 
