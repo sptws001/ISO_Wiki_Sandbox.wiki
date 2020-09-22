@@ -10,18 +10,19 @@
   * [2. Configure model project][configure-model-project]
   * [3. Edit model project][edit-model-project]
   * [4. Merge changes to Harmonized Model][merge-model-changes]
-* [Version control and Enterprise Architect][about-version-control]
-* [Model documentation and publication][model-documentation-and-publication]
-  * [Documentation of UML models][documentation-of-uml-models]
-  * [Model version and status][model-version-and-status]
-  * [Model diagram export][model-diagram-export]
-  * [Creating XML schemas from the Harmonized Model using ShapeChange][creating-xml-schemas-with-shapechange]
 * [Model quality management and tools][model-quality-and-tools]
   * [Model project review using Enterprise Architect][project-review]
-  * [Model searches in Enterprise Architect][model-searches-in-Enterprise-Architect]  
+  * [Model searches in Enterprise Architect][model-searches-in-Enterprise-Architect]
   * [Scripts in Enterprise Architect][scripts-in-Enterprise-Architect]
+  * [Model quality checks][model-quality-checks]
+* [Model documentation and publication][model-documentation-and-publication]
+  * [Documentation of UML models][documentation-of-uml-models]
+  * [Model versions and status][model-versions-and-status]
+  * [Model diagram export][model-diagram-export]
+  * [Creating XML schemas from the Harmonized Model using ShapeChange][creating-xml-schemas-with-shapechange]
+* [Version control and Enterprise Architect][about-version-control]
+* [Useful tools for use with Enterprise Architect](useful-tools-for-use-with-Enterprise-Architect)
 
- 
 [home]: Home
 [resources]: Harmonized-Model-resources
 [model-access]: Harmonized-Model-access
@@ -39,9 +40,11 @@
 [model-documentation-and-publication]: Documentation-and-publication-of-models
 [documentation-of-uml-models]: Documentation-of-uml-models
 [model-diagram-export]: Model-diagram-export
-[model-version-and-status]: Model-versions-and-status
+[model-versions-and-status]: Model-versions-and-status
 [model-searches-in-Enterprise-Architect]: Model-searches-in-Enterprise-Architect
 [scripts-in-Enterprise-Architect]: Scripts-in-Enterprise-Architect
+[model-quality-checks]: Model-quality-checks
 [creating-xml-schemas-with-shapechange]: Creating-XML-Schemas-from-the-Harmonized-Model-using-ShapeChange
+[useful-tools-for-use-with-Enterprise-Architect]: Useful-tools-for-use-with-Enterprise-Architect
 
 

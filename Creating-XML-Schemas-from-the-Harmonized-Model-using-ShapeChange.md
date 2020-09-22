@@ -1,20 +1,24 @@
 
-In order to utilize ISO TC211 UML models in practical applications, they must be implemented in a representation that can be serialized and transmitted between information processing agents.  Most current implementations are using XML as the serialization scheme, with XML schema documents used to define the structure of interchange documents. In order to automatically produce schema implementing the conceptual models, a software process is needed to generate XML schema from the UML models. The process described here was used for several recent standards.
+## Creating XML schemas from the Harmonized Model
 
-## Software Requirements
-This section provides a high level overview; for details see the [Harmonized Model Management Group wiki](https://github.com/ISO-TC211/HMMG/wiki).
+In order to utilize ISO TC211 UML models in practical applications, they must be implemented in a representation that can be serialized and transmitted between information processing agents. Most current implementations are using XML as the serialization scheme, with XML schema documents used to define the structure of interchange documents. In order to automatically produce schema implementing the conceptual models, a software process is needed to generate XML schema from the UML models.
 
-[Enterprise Architect](http://www.sparxsystems.com.au/) (EA):  A commercial software package used to create, update and manage the ISO TC211 Harmonized UML Model. Descriptions here are based on version 12.1.1230; as of 2017-07 the current version of Enterprise Architect is 13.5, but procedures here have not been tested with new versions.
+### Software Requirements
 
-[ISO TC211 Harmonized Model](https://inspire-twg.jrc.it/svn/iso/isotc211/):  The ISO TC211 Harmonized Model is stored in a web-accessible directory that contains files containing all UML models under the stewardship of TC211. Models are exported from Enterprise Architect using the XMI XML interchange format for UML models, and these XMI files are maintained under version control (see Subversion below) in the online directory. UML modeling software packages other than Enterprise Architect should be able to use these XMI files, but in practice, the format is not standardized enough to reliably translate all aspects of a model (notes, tags, color coding etc.).  The XMI documents in the TC 211 harmonized model repository use the following namespaces: xmi.version="1.1" xmlns:UML="omg.org/UML1.3", with Enterprise Architect exporter version 2.5, and windows-1252 character encoding.  
+[ISO TC211 Harmonized Model XMI packages](https://github.com/ISO-TC211/HMMG/tree/master/XMI/2.1): UML modeling software packages other than Enterprise Architect should be able to use these XMI files, but in practice, the format is not sufficiently standardized to reliably translate all aspects of a model (notes, tags, color coding etc.). As such Enterprise Architect is used for consistency and reliability.
 
-[Subversion](https://subversion.apache.org/): The TC211 Harmonized Model repository is managed using Subversion software, and open source package from the Apache Software Foundation. In order to check out model components and check in changes, you must have a subversion client on your machine that is connected to the model repository.
+**Information**
+>The XMI documents in the TC 211 harmonized model repository use the following namespaces: xmi.version="2.1" xmlns:UML="omg.org/UML1.3", with Enterprise Architect exporter version 2.5, and windows-1252 character encoding.  
 
-[ShapeChange](http://shapechange.net/): An open source software package from Interactive Instruments GmbH software that implements the UML to XML transformation to generate XML schema for model implementation.
+[Enterprise Architect](http://www.sparxsystems.com/) (EA): Enterprise Architect is used to create, update and manage the ISO TC211 Harmonized UML Model. Descriptions here are based on version 15.2.
+
+[Git client](): Please see *Version control and Enterprise Architect* page for details.
+
+[ShapeChange](https://shapechange.net/): An open source software package from Interactive Instruments GmbH software that implements the UML to XML transformation to generate XML schema for model implementation. A [GitHub site](https://github.com/ShapeChange/ShapeChange) also exists for ShapeChange.
 
 [Solid Ground](https://confluence.csiro.au/display/solidground/Solid+Ground+Toolset): A software extensions for EA originated by CSIRO that is very useful for testing UML models before running ShapeChange. The software is no longer maintained by CSIRO. A copy of the installer for Windows (Solid_Ground_Setup.msi) is in the  [XML Maintenance Group](https://github.com/ISO-TC211/XML/tree/master/MaintenanceTools) repository.  Some documentation is available in a file in that repository.
 
-## Model Setup
+### Model Setup
 In order to generate XML schema for TC211, a specific [UML profile](http://shapechange.net/app-schemas/uml-profile/) must be followed in constructing the UML model. The online ShapeChange documentation is recommended if you have any questions. A few key stereotypes and tags are described here.
 <table cellspacing="0" cellpadding="0">
  <tr>
@@ -84,7 +88,7 @@ _Figure 2. Folder naming for the ISO TC211 XML schema directories._
 
 Schema are loaded into this structure by specifying ‘xsdLocation’ tagged values that provide paths (see Figure 1) to the location where the generated schema will be saved. The path locations are relative to the root directory where ShapeChange is executed.
 
-## Workflow
+### Workflow
 The UML models in the main TC211 harmonized model [repository](https://inspire-twg.jrc.ec.europa.eu/svn/iso/isotc211/) have not been edited and configured to work directly with ShapeChange.  The 'implementation-XML' subdirectory in this repository should be accessed as a separate repository. It contains copies of the UML models from the main harmonized model that have been edited to enable xml schema generation. These copies were generated by exporting XMI from the main repository and importing into the implementation repository with new identifiers assigned to the model elements. Thus, cross model linkages can be established in the implementation model independent of the main harmonized model.  
 
 Here’s the process. For more detailed information see the HMMG wiki pages on Connecting to the Harmonized Model Repository.
