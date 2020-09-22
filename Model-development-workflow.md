@@ -7,7 +7,7 @@ Key activities include:
 
 The following sections outline the typical and recommended workflow for project teams and HMMG members.
 
-![Figure - Model development workflow](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/HM-Model-Development-Workflow.png)
+![Figure - Model development workflow](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/ModelDevelopmentWorkflow/HM-Model-Development-Workflow.png)
 
 ### 1.0 Initiate model development or maintenance
 The initiation of model development or maintenance focuses on setting model baselines for use by project teams. The intent is to ensure that development and maintenance activities are based on the most appropriate starting point, such that new and modified model packages can be easily integrated into the Harmonized Model once approved.

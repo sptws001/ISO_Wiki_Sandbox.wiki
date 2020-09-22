@@ -11,7 +11,11 @@ Model quality management activities typically involve a mix of manual, automated
 ### Types of model quality activities
 
 
+### Model comparisons in Enterprise Architect
+
+
 ### Model searches
+
 
 ### Enterprise Architect scripting
 

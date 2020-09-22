@@ -3,7 +3,7 @@ The model editing process consists of the development or maintenance that would 
 
 This process outlines the core activities related to project version control through the development process as opposed to the detailed model editing tasks. For more complex version control scenarios, please refer to the Git documentation site for additional resources and examples.
 
-![Figure - Edit model project](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/HM-Edit-Model-Project.png)
+![Figure - Edit model project](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/ModelDevelopmentWorkflow/HM-Edit-Model-Project.png)
 
 ### 3.1 Create branch in version control project
 Once the project team's version control project is initialized, development is initiated by team members. The first step is the create a branch to manage development that is in-progress. This allows the individual editors to manage their own work, track the changes they are making, and rollback changes should any errors occur during development. 
