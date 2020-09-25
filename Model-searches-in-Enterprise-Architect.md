@@ -1,33 +1,31 @@
-[Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki) [Basic UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Basic-UML) [Tools](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Useful-tools-for-use-in-or-together-with-Enterprise-Architect)
-***
-# Searching an EA Model
+# Model searches in Enterprise Architect
 
-In EA, you can run [model searches](http://sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Model+Search%22&Realm=EA+User+Guide&external=true) in order to quickly find elements of interest (not to confuse with searching using the Find in Project Browser button, accessible from the [Project Browser Toolbar](http://sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Project+Browser+Toolbar%22&Realm=EA+User+Guide&external=true)). Searches are accessible via Edit | Find in Project or Edit | Search in Model (Ctrl-F or Ctrl+Alt+A). Select a search in the Search drop-down list and click on the Run button.
+In Enterprise Architect(EA), it is possible to execute [model searches](http://sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Model+Search%22&Realm=EA+User+Guide&external=true) in order to quickly find elements of interest (not to confuse with searching using the Find in Project Browser button, accessible from the [Project Browser Toolbar](http://sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Project+Browser+Toolbar%22&Realm=EA+User+Guide&external=true)). Searches are accessible via Edit | Find in Project or Edit | Search in Model (Ctrl-F or Ctrl+Alt+A). Select a search in the Search drop-down list and click on the Run button.
 
 ## Built-in searches
 
 EA contains some predefined searches in category "Built-In" in the Search drop-down list.
 
-[![built-in searches](https://sites.google.com/site/geographicinformationmodelling/validation-of-ea-models/ea_built_in_searches.png)](https://sites.google.com/site/geographicinformationmodelling/validation-of-ea-models/ea_built_in_searches.png?attredirects=0)
+[![built-in searches](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/EA-ModelSearch/Search-EA-built-in-searches.png)
 
 ## Searches imported from an XML-file
 
 Searches can be imported from an XML file (an XML file starting with tag `<RootSearch>`) using the Import Search button in the Search Builder Toolbar (make this toolbar visible by clicking on the Builder button). Searches imported from an XML-file will appear in the category "My Searches" in the Search drop-down list.  
 
-## Searches part of an MDG Technology  
+## Searches included with an MDG Technology  
 
 An MDG Technology (an XML file starting with tag `<MDG.Technology>`) is imported using Tools | MDG Technology Import. Searches imported as part of an MDG Technology will appear in a category having the name of the MDG Technology in the Search drop-down list.  
 
 # Creation of new search definitions
 
-In EA, you can define your own searches (EA User Guide: [Create Search Definitions](http://www.sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Create+Search+Definitions%22&Realm=EA+User+Guide&external=true)). The most powerful searches are SQL searches enriched with EA-macros (Enterprise Architect files have by default [Jet 3.5](http://en.wikipedia.org/wiki/Microsoft_Jet) as database engine, which is the same one as [Microsoft Access](http://en.wikipedia.org/wiki/Microsoft_Access) is built on).  
+In EA, you can define your own searches (EA User Guide: [Create Search Definitions](http://www.sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Create+Search+Definitions%22&Realm=EA+User+Guide&external=true)). The most powerful searches are SQL searches enriched with EA-macros (Enterprise Architect files have by default [Jet 4.0](http://en.wikipedia.org/wiki/Microsoft_Jet) as database engine, which is the same one as [Microsoft Access](http://en.wikipedia.org/wiki/Microsoft_Access) is built on).  
 
 1.  Go to Edit | Find in Project (Ctrl-F or Ctrl+Alt+A).
 2.  Click on the Builder button.  
 3.  Create a new search definition, give it a name and make sure that the Editor Type is SQL Editor.  
-    [![create new search definition](https://sites.google.com/site/geographicinformationmodelling/validation-of-ea-models/ea_new_search_definition.png)](https://sites.google.com/site/geographicinformationmodelling/validation-of-ea-models/ea_new_search_definition.png?attredirects=0)
+    [![create new search definition](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/EA-ModelSearch/Search-EA-create-search.png)
 4.  Define your search in SQL, including macros if needed.  
-    [![search builder](https://sites.google.com/site/geographicinformationmodelling/validation-of-ea-models/ea_search_builder_sql.png)](https://sites.google.com/site/geographicinformationmodelling/validation-of-ea-models/ea_search_builder_sql.png?attredirects=0)
+    [![search builder](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/EA-ModelSearch/Search-EA-define-search-SQL.png)
 5.  Select the element in the Project Browser you want to run the search on.  
 6.  Click on the Run button.  
 

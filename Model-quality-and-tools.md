@@ -19,17 +19,3 @@ In general, the following types of model checks should be performed by project t
 Enterprise Architect provides a number of core facilities in which to implement and/or execute model quality tests. Furthermore, a number of teams have developed test suites to support more systematic model quality control.
 
 This wiki will outline some of the core capabilities, then proceed to highlighting where checks and quality reports have already been implemented.
-
-### Model comparisons in Enterprise Architect
-
-
-### Model searches
-
-
-### Enterprise Architect scripting
-
-
-### Enterprise Architect add-ins
-
-
-
