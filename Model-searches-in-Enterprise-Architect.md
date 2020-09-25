@@ -1,12 +1,12 @@
 # Model searches in Enterprise Architect
 
-In Enterprise Architect(EA), it is possible to execute [model searches](http://sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Model+Search%22&Realm=EA+User+Guide&external=true) in order to quickly find elements of interest (not to confuse with searching using the Find in Project Browser button, accessible from the [Project Browser Toolbar](http://sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Project+Browser+Toolbar%22&Realm=EA+User+Guide&external=true)). Searches are accessible via Edit | Find in Project or Edit | Search in Model (Ctrl-F or Ctrl+Alt+A). Select a search in the Search drop-down list and click on the Run button.
+In Enterprise Architect(EA), it is possible to execute [model searches](https://sparxsystems.com/enterprise_architect_user_guide/15.2/model_navigation/search_view.html) in order to quickly find elements of interest (not to confuse with searching using the Find in Project Browser button, accessible from the [Project Browser Toolbar](https://sparxsystems.com/enterprise_architect_user_guide/13.5/user_interface/projecttoolbar.html). Searches are accessible via Edit | Find in Project or Edit | Search in Model (Ctrl-F or Ctrl+Alt+A). Select a search in the Search drop-down list and click on the Run button.
 
 ## Built-in searches
 
 EA contains some predefined searches in category "Built-In" in the Search drop-down list.
 
-[![built-in searches](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/EA-ModelSearch/Search-EA-built-in-searches.png)
+![built-in searches](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/EA-ModelSearch/Search-EA-built-in-searches.png)
 
 ## Searches imported from an XML-file
 
@@ -18,14 +18,14 @@ An MDG Technology (an XML file starting with tag `<MDG.Technology>`) is imported
 
 # Creation of new search definitions
 
-In EA, you can define your own searches (EA User Guide: [Create Search Definitions](http://www.sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Create+Search+Definitions%22&Realm=EA+User+Guide&external=true)). The most powerful searches are SQL searches enriched with EA-macros (Enterprise Architect files have by default [Jet 4.0](http://en.wikipedia.org/wiki/Microsoft_Jet) as database engine, which is the same one as [Microsoft Access](http://en.wikipedia.org/wiki/Microsoft_Access) is built on).  
+In EA, you can define your own searches (EA User Guide: [Create Search Definitions](https://sparxsystems.com/enterprise_architect_user_guide/15.2/model_navigation/creating_filters.html)). The most powerful searches are SQL searches enriched with EA-macros (Enterprise Architect files have by default [Jet 4.0](http://en.wikipedia.org/wiki/Microsoft_Jet) as database engine, which is the same one as [Microsoft Access](http://en.wikipedia.org/wiki/Microsoft_Access) is built on).  
 
 1.  Go to Edit | Find in Project (Ctrl-F or Ctrl+Alt+A).
 2.  Click on the Builder button.  
 3.  Create a new search definition, give it a name and make sure that the Editor Type is SQL Editor.  
-    [![create new search definition](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/EA-ModelSearch/Search-EA-create-search.png)
+    ![create new search definition](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/EA-ModelSearch/Search-EA-create-search.png)
 4.  Define your search in SQL, including macros if needed.  
-    [![search builder](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/EA-ModelSearch/Search-EA-define-search-SQL.png)
+    ![search builder](https://github.com/sptws001/ISO_Wiki_Sandbox/blob/master/WikiIllustrations/EA-ModelSearch/Search-EA-define-search-SQL.png)
 5.  Select the element in the Project Browser you want to run the search on.  
 6.  Click on the Run button.  
 
@@ -53,7 +53,7 @@ TODO
 
 ## CLASSGUID & CLASSTYPE
 
-If you have specified CLASSGUID and CLASSTYPE as part of the result set EA will render an according icon in front of each result line. Elements, Operations and Attributes can directly be opened via a double-click in the result set. Diagrams and Packages however do not open directly. Instead you have to locate them in the project browser via Alt-G and open from there [[Inside Enterprise Architect](https://leanpub.com/InsideEA "KILIAN, Thomas. Inside Enterprise Architect [online]. Leanpub, 2014. Available from: https://leanpub.com/InsideEA")] [[EA User Guide](http://www.sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Create+Search+Definitions%22&Realm=EA+User+Guide&external=true)].
+If you have specified CLASSGUID and CLASSTYPE as part of the result set EA will render an according icon in front of each result line. Elements, Operations and Attributes can directly be opened via a double-click in the result set. Diagrams and Packages however do not open directly. Instead you have to locate them in the project browser via Alt-G and open from there [Inside Enterprise Architect](https://leanpub.com/InsideEA "KILIAN, Thomas. Inside Enterprise Architect [online]. Leanpub, 2014. Available from: https://leanpub.com/InsideEA")] [[EA User Guide](http://www.sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Create+Search+Definitions%22&Realm=EA+User+Guide&external=true).
 
 ```sql
 select t_object.ea_guid as CLASSGUID, t_object.Object_Type as CLASSTYPE (, ...) from t_object
