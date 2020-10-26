@@ -1,8 +1,8 @@
-[Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki) [Basic UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Basic-UML) [Tools](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Useful-tools-for-use-in-or-together-with-Enterprise-Architect)
-***
+# Model scripts in Enterprise Architect
+
 Enterprise Architect offers the capability to edit, run, debug and manage scripts. Note: scripting is not available in the Professional and Desktop editions [[Sparx](http://www.sparxsystems.com/products/ea/compare-editions.html)].
 
-# Architecture
+## Architecture
 In short, EA serves as a [ActiveX](http://www.yourdictionary.com/activex#computer) [scripting host](http://www.yourdictionary.com/scripting-host#computer) for 3 ActiveX [scripting engines](http://www.techopedia.com/definition/26982/scripting-engine), each supporting a different language, more specifically
 * a VBScript engine (installed by default on Windows)
 * a JScript engine (installed by default on Windows)
@@ -12,7 +12,7 @@ VBScript is a subset of Visual Basic [[Wikipedia](https://en.wikipedia.org/wiki/
 
 Through scripts in EA, the internals of EA models can be accessed. E.g. the author of an class can be changed, a list of the elements in a package can be retrieved or tagged values can be added to elements fulfilling certain criteria. All the objects, methods, operators, etc. available in JScript, VBScript and JavaScript are of course also available in scripts in EA. This includes e.g. array handling, regular expressions and file processing.
 
-# Tips & tricks
+## Tips & tricks
 ## Script names
 Suggested naming conventions for scripts (prefixes):
 * CHG: scripts that change the model
@@ -58,7 +58,7 @@ stream.Close();
 ## Including other scripts
 `!INC`
 
-# Examples of useful scripts
+## Examples of useful scripts
 ## Local Scripts
 EA is shipped with examples, especially in JScript and VBScript, in the "Local Scripts" script group (Tools | Scripting > Scripts).
 
@@ -73,7 +73,7 @@ Example scripts on this page: https://github.com/ISO-TC211/UML-Best-Practices/tr
 ## Enterprise Architect VBScript Library
 Library of wrappers and scripts for Enterprise Architect automation using VBScript: https://github.com/GeertBellekens/Enterprise-Architect-VBScript-Library. See also this tutorial: http://community.sparxsystems.com/tutorials/919-how-to-use-the-enterprise-architect-vbscript-library.
 
-# More information
+## More information
 * EA User Guide (in EA installation):
   * section Automation and Scripting | Scripting: information about the GUI for scripting
   * section Automation and Scripting | Enterprise Architect Object Model | Reference: provides detailed information on all the objects available in the object model provided by the Automation Interface

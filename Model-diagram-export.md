@@ -1,6 +1,4 @@
-[Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki) [Diagram design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
-[Documentation](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Documentation)
-***
+# Model diagram export
 
 Diagrams can be saved to images from the _Diagram_ menu in Enterprise Architect, or by the shortcut **CTRL-T**. To copy the diagram to the clipboard, use the shortcut **CTRL-B**.
 

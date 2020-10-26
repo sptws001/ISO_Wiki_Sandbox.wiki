@@ -1,4 +1,4 @@
-## Version control
+# Version control
 
 Version control encompasses the practices necessary to manage various versions of a resource throughout its lifecycle. Although version control is typically attributed to software development, these practices go beyond software and are commonly applied to documents, data, and so on.
 
@@ -10,21 +10,21 @@ Previously, SVN was used as the version control system for maintenance and acces
 
 All changes to the official versions of the Harmonized Model available from GitHub and Sparx Systems ProCloud are managed through formal version control by the Harmonized Model Maintenance Group. Though not mandatory, it is recommended that project teams consider the use of version control through the standard development process.
 
-### Git 
+## Git 
 
 Reference documentation and related resources for Git are available [online](https://git-scm.com/doc). This documentation covers basic to advanced concepts, including many version control use cases. The [model development workflow](Model-development-workflow) section of this wiki provides an overview of a typical standard developmetn process with version control steps.
 
-### Git client software
+## Git client software
 
 Command line and GUI clients can be downloaded from https://git-scm.com/downloads. 
 
 Additional Git clients are listed on https://git-scm.com/downloads/guis, and other tools, such as [Visual Studio (all editions)](https://visualstudio.microsoft.com/) can be extended to support Git as well.
 
-### Git and Enterprise Architect
+## Git and Enterprise Architect
 
 > Unlike SVN, there is currently no seamless integration between Enterprise Architect and Git. Although XMI model exchange continues to be a critical component of Harmonized Model maintenance, with Git, all version control is external to Enterprise Architect (version control of Enterprise Architect project files and published XMI files individual packages) and follows typical Git version control processes.
 
-### The Harmonized model in GitHub
+## The Harmonized model in GitHub
 
 A working client (UML editor) for the Harmonized Model repository has 3 components involved, as follows:
 * The Git Server, in this case, GitHub.

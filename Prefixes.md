@@ -1,4 +1,4 @@
-## Package tags used in the Harmonized Model
+# Package tags used in the Harmonized Model
 
 Prefixes used in existing ISO/TC211 models
 

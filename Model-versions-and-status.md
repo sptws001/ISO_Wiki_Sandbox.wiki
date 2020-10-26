@@ -1,5 +1,4 @@
-[Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki) [Modelling](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-modelling)
-***
+# Model versions and status
 
 > As UML models are revised, there will be new packages created for each version, and thereby there will also exist multiple versions of the same class in the complete model registry. 
 
@@ -17,7 +16,7 @@ It is not possible to see from this search which class is from different version
 ## Status, Phase and Version
 Enterprise Architect has some useful metadata on elements and packages: Status, Phase and Version. These parameters are useful for identifying versions, and may be set for all packages and elements in one operation: [Project Browser | Right-click on Package | Advanced | Update Package Status](http://sparxsystems.com/enterprise_architect_user_guide/12.1/project_management/updatepkgstatus.html)
 
-### Status
+## Status
 Status is based on a predefined code list in Enterprise Architect: Approved, Implemented, Mandatory, Proposed, Validated. But this code list can be changed in **Project - Settings - Project Types - General Types**.
 
 For conceptual models in ISO/TC211-standards and similar, the most relevant values are 
@@ -28,7 +27,7 @@ For conceptual models in ISO/TC211-standards and similar, the most relevant valu
 
 Other values may be applicable for national or regional models.
 
-### Phase
+## Phase
 Phase is free text, but for ISO/TC211 models it will be natural to use the official phases:
 * **WD** - Working Draft
 * **CD** - Committee Draft
@@ -40,7 +39,7 @@ Phase is free text, but for ISO/TC211 models it will be natural to use the offic
 
 Other values may be applicable for national or regional models.
 
-### Version
+## Version
 Version is also free text. For ISO/TC211 models the value should be the year the model was published. 
 Other values may be applicable for national or regional models.
 

@@ -29,13 +29,11 @@ In EA, you can define your own searches (EA User Guide: [Create Search Definitio
 5.  Select the element in the Project Browser you want to run the search on.  
 6.  Click on the Run button.  
 
-# Using Searches for Validation
+## Using Searches for Validation
 
 Searches can be used to point out classes, attributes or other UML-elements that do not conform to certain requirements or recommendations in standards and best practices.
 
-TODO add examples
-
-# Sharing searches with others
+## Sharing searches with others
 
 ## Import and Export of Searches
 
@@ -49,8 +47,7 @@ It may be an option to store such an XML-file in the same repository as the UML-
 
 TODO
 
-# Tips & Tricks
-
+## Tips & Tricks
 ## CLASSGUID & CLASSTYPE
 
 If you have specified CLASSGUID and CLASSTYPE as part of the result set EA will render an according icon in front of each result line. Elements, Operations and Attributes can directly be opened via a double-click in the result set. Diagrams and Packages however do not open directly. Instead you have to locate them in the project browser via Alt-G and open from there [Inside Enterprise Architect](https://leanpub.com/InsideEA "KILIAN, Thomas. Inside Enterprise Architect [online]. Leanpub, 2014. Available from: https://leanpub.com/InsideEA")] [[EA User Guide](http://www.sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Create+Search+Definitions%22&Realm=EA+User+Guide&external=true).
@@ -63,15 +60,3 @@ select t_diagram.ea_guid as CLASSGUID, t_diagram.Diagram_Type as CLASSTYPE (, ..
 select t_package.ea_guid as CLASSGUID, 'Package' AS CLASSTYPE (, ...) from t_package
 select t_operation.ea_guid as CLASSGUID, 'Operation' AS CLASSTYPE (, ...) from t_operation
 ```
-
-## Tags
-
-TODO: #Branch#  
-
-## SQL with other tools
-
-TODO  
-
-# Further reading
-
-TODO
