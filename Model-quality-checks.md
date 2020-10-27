@@ -3,7 +3,7 @@
 The following list of quality checks has been developed by teams and are available for use to imrpvoe model quality and productivity during and following the model development process. The list of checks and tools will continue to evolve over time.
 
 | Model entity type   |    Attribute    |  Quality Check |  Notes  |  Tool  | Implementation Mechanism |
-|:----------|:----------|:----------|:----------||:----------|:----------|
+|:----------|:----------|:----------|:----------|:----------|:----------|
 | EaElement | Name | An element must not have the same name as a second component in the same package. |  | val_package_is_namespace | ModelSearch |
 | EaElement | General | Author, version and status have been set correctly on all elements and diagrams (script). |  |  |  |
 | UmlClass | Definition | A class must have a definition. |  | val_class_definition | ModelSearch |
