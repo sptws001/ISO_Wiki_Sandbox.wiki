@@ -8,7 +8,7 @@ This process outlines the critical steps required for model project setup by the
 ## 2.1 Create new ("local") version control project
 When a project team undertakes the development or revision of a model package, it is recommended that a new version control project be created. Any version control system may be used, though Git is currently used by the Harmonized Model Maintenance Group for managing the Editorial and Official versions of the Harmonized Model.
 
-For more information, please refer to #TODO INSERT LINK TO ABOUT VERSION CONTROL PAGE 
+For more information, please refer to [Version control and Enterprise Architect](https://github.com/sptws001/ISO_Wiki_Sandbox/wiki/Version-control-and-Enterprise-Architect)
 
 ## 2.2 Create new EA project
 There are currently several options for setting the starting Enterprise Architect project for the project team:

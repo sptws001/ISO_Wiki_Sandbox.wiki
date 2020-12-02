@@ -31,7 +31,7 @@ In EA, you can define your own searches (EA User Guide: [Create Search Definitio
 
 ## Using Searches for Validation
 
-Searches can be used to point out classes, attributes or other UML-elements that do not conform to certain requirements or recommendations in standards and best practices.
+Searches can be used to identify classes, attributes or other UML-elements that do not conform to certain requirements or recommendations in standards and best practices. For example, requirements for unique names, identification of orphans, specification of multiplicity on associations, and so on.
 
 ## Sharing searches with others
 
@@ -45,7 +45,7 @@ It may be an option to store such an XML-file in the same repository as the UML-
 
 ## Bundle searches in an MDG Technology
 
-TODO
+Enterprise Architect provides a wizard for producing an MDG technology containing resources from the active project. Detailed information can be found at [Create MDG Technology File](https://www.sparxsystems.com/enterprise_architect_user_guide/15.2/modeling/creatingmdgtechnologies.html) on the Sparx Systems web site.
 
 ## Tips & Tricks
 ## CLASSGUID & CLASSTYPE

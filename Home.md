@@ -9,6 +9,7 @@ The wiki content can be accessed directly via the table of contents, and is gene
 * model development and maintenance workflow
 * model quality and tools
 * model publication and exchange
+* other topics (version control, etc.)
 
 **Important** This wiki is not intended to duplicate the wealth of technical information available on the Sparx Systems or GitHub web sites, and focuses specifically on core concepts related to effectively work with and maintain the Harmonized Model using these and other useful tools.
 
