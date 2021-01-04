@@ -12,8 +12,8 @@ Model quality management activities typically involve a mix of manual, automated
 
 In general, the following types of model checks should be performed by project teams and HMMG:
 
-* **basic UML conformance checks** - Presence of names, definitions, uniqueness of names, no orphan elements, ...
-* **conformance tests** - test identified in individual standards
+* **basic UML conformance checks** - presence of names, definitions, uniqueness of names, no orphan elements, ...
+* **conformance tests** - tests identified in individual standards
 * **other practices** - informal or defacto best practices such as "all concepts must be present in at least one model diagram", ...
 
 ## Implementation of quality checks
@@ -36,7 +36,7 @@ For more sophisticated checks that cannot be handled through model searches, mod
 
 ## Enterprise Architect add-ins
 
-Enterprise Architect add-ins are the most advanced option for implementing model quality checks and other logic. Not only can add-ins use used to package and exchange model searches, they are commonly used to package logic developed enternal to Enterprise Architect, using languages such as Java or .NET. The advantage of an Enterprise Architect add-in is that it can implemented such that it is de-coupled from the model repository. It is necessary to register the add-in with Enterprise Architect and enable it, but the code is maintained in one location and avoids the synchronization issues that can occur with scripts stored directly within the model repository.
+Enterprise Architect add-ins are the most advanced option for implementing model quality checks and other logic. Not only can add-ins use used to package and exchange model searches, they are commonly used to package logic developed external to Enterprise Architect, using languages such as Java or .NET. The advantage of an Enterprise Architect add-in is that it can implemented such that it is de-coupled from the model repository. It is necessary to register the add-in with Enterprise Architect and enable it, but the code is maintained in one location and avoids the synchronization issues that can occur with scripts stored directly within the model repository.
 
 ## Implementation of quality related checks
 
